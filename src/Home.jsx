@@ -899,16 +899,6 @@ const Home = () => {
                     },
                   }}
                 >
-                  <FormatQuoteIcon
-                    sx={{
-                      fontSize: 40,
-                      color: "#3772ff",
-                      position: "absolute",
-                      top: 25,
-                      left: 25,
-                    }}
-                  />
-
                   <Typography
                     sx={{
                       fontSize: "18px",
